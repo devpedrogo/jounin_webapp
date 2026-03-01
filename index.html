@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JouninReact COPY</title>
+    <link rel="icon" href="img/favicon.ico" type="image/png">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsivo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+    <div class="conteiner-principal">
+        <nav class="nav-lateral">
+            <button class="fechar sair"><i class="fa-solid fa-xmark"></i></button>
+            <div class="logo-nav">
+                <img src="img/logo.webp" alt="logo">
+            </div>
+            <div class="opcoes">
+                <a href="#" onclick="mudarSecao('inicio')" class="back-active a-sections"><i
+                        class="fa-solid fa-house i-color icones"></i>Inicio</a>
+                <a href="#" onclick="mudarSecao('filmes')" class="a-sections"><i
+                        class="fa-solid fa-photo-film icones"></i>Filmes</a>
+                <a href="#" onclick="mudarSecao('series')" class="a-sections"><i
+                        class="fa-solid fa-folder icones"></i>Series</a>
+                <a href="#" onclick="mudarSecao('animes')" class="a-sections"><i
+                        class="fa-solid fa-desktop icones"></i>Animes</a>
+                <a href="#" onclick="mudarSecao('desenhos')" class="a-sections"><i
+                        class="fa-solid fa-globe icones"></i>Desenhos</a>
+                <a href="#" onclick="mudarSecao('leituras')" class="a-sections"><i
+                        class="fa-solid fa-book icones"></i>Leituras</a>
+            </div>
+            <div class="conteudos">
+                <div class="h1">
+                    <span></span>
+                    <h1>Conteúdos</h1>
+                </div>
+                <a href="#"><i class="fa-solid fa-video"></i>Gratuitos</a>
+                <a href="#"><i class="fa-regular fa-gem"></i>Exclusivos</a>
+                <a href="#"><i class="fa-solid fa-headphones"></i>Dual Audio</a>
+            </div>
+            <div class="outros">
+                <a href="#"><i class="fa-solid fa-money-bill"></i>Patrocinios</a>
+                <a href="#"><i class="fa-solid fa-star"></i>Favoritos</a>
+                <a href="#"><i class="fa-sharp fa-solid fa-question"></i>Suporte</a>
+            </div>
+            <footer>
+                <div class="foo-icons">
+                    <i class="fa-brands fa-youtube"></i>
+                    <i class="fa-brands fa-twitch"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-discord"></i>
+                </div>
+            </footer>
+        </nav>
+        <main>
+            <header>
+                <div class="search">
+                    <input type="search" placeholder="Pesquisar por filmes, séries e animes">
+                    <button><i class="fa-solid fa-feather"></i> IA</button>
+                    <i class="fa-solid fa-magnifying-glass lupa"></i>
+                </div>
+                <div class="buttons">
+                    <div class="btns-laterais">
+                        <button class="btn-menu"><i class="fa-solid fa-bars"></i></button>
+                        <button class="btn-ass"><i class="fa-regular fa-chess-queen"></i><span class="ass-text">Assinatura</span></button>
+                    </div>
+                    <button class="btn-login">Fazer login</button>
+                </div>
+            </header>
+
+            <section id="inicio" class="non-active active">
+                <div class="banners">
+                    <img src="img/banner.jpg" alt="bannerck">
+                </div>
+                <div> 
+                    <div class="cards">
+                        <div><img src="img/logo.webp" alt=""></div>
+                        <div><img src="img/logo.webp" alt=""></div>
+                        <div><img src="img/logo.webp" alt=""></div>
+                    </div>
+                </div>
+                <div>
+                    FILMES
+                </div>
+                <div>
+                    FILMES
+                </div>
+            </section>
+
+            <section id="filmes" class="non-active">
+                Filmes
+                <div>
+                    FILMES
+                </div>
+                <div>
+                    FILMES
+                </div>
+                <div>
+                    FILMES
+                </div>
+                <div>
+                    FILMES
+                </div>
+            </section>
+
+            <section id="series" class="non-active">
+                Series
+                <div>
+                    FILMES
+                </div>
+                <div>
+                    FILMES
+                </div>
+                <div>
+                    FILMES
+                </div>
+                <div>
+                    FILMES
+                </div>
+            </section>
+
+            <section id="animes" class="non-active">
+                Animes
+            </section>
+
+            <section id="desenhos" class="non-active">
+                Desenhos
+            </section>
+
+            <section id="leituras" class="non-active">
+                Leitura
+            </section>
+
+            <section id="buscar" class="non-active">
+                Buscar
+            </section>
+
+            <section id="chat" class="non-active">
+                Chat
+            </section>
+
+            <nav class="nav-end">
+                <ul>
+                    <li onclick="mudarSecao('inicio')" class="a-li">
+                        <a href="#" class="border-nav-end">
+                            <i class="fa-solid fa-house i-color"></i>
+                            Inicio
+                        </a>
+                    </li>
+                    <li onclick="mudarSecao('buscar')" class="a-li">
+                        <a href="#">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                            Buscar
+                        </a>
+                    </li>
+                    <li onclick="mudarSecao('chat')" class="a-li">
+                        <a href="#">
+                            <i class="fa-regular fa-message"></i>
+                            Chat
+                        </a>
+                    </li>
+                    <li onclick="mudarSecao('filmes')" class="a-li">
+                        <a href="#">
+                            <i class="fa-solid fa-photo-film"></i>
+                            Filmes
+                        </a>
+                    </li>
+                    <li onclick="mudarSecao('series')" class="a-li">
+                        <a href="#">
+                            <i class="fa-solid fa-folder"></i>
+                            Series
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </main>
+
+
+        <div class="conteiner-modal">
+            <div class="modal">
+                <button class="sair"><i class="fa-solid fa-xmark"></i></button>
+                <div class="header-modal">
+                    <img src="img/logo.webp" alt="logo">
+                    <h2>Faça login para continuar</h2>
+                </div>
+                <form action="#">
+                    <div class="inputs">
+                        <label for="#">Email</label>
+                        <input type="email" placeholder="Seu email">
+                    </div>
+                    <div class="inputs">
+                        <label for="#">Senha</label>
+                        <input type="password" id="senha" placeholder="Sua senha">
+                        <span id="eye-icon" class="eye-icon" onclick="togglePassword()">
+                            <i class="fas fa-eye"></i> <!-- Ícone do olho -->
+                        </span>
+                        <span>
+                            <a href="#">Esqueceu sua senha?</a>
+                        </span>
+                    </div>
+                    <button>Entrar</button>
+                    <p>Não tem uma conta? <a href="#" class="link-criar-conta">Crie uma agora!</a></p>
+                </form>
+            </div>
+            <div class="modal modal-criar-conta">
+                <button class="sair"><i class="fa-solid fa-xmark"></i></button>
+                <div class="header-modal">
+                    <img src="img/logo.webp" alt="logo">
+                    <h2>Crie uma conta</h2>
+                </div>
+                <form action="#">
+                    <div class="inputs">
+                        <label for="#">Nome</label>
+                        <input type="text" placeholder="Seu nome">
+                    </div>
+                    <div class="inputs">
+                        <label for="#">Email</label>
+                        <input type="email" placeholder="Seu email">
+                    </div>
+                    <div class="inputs">
+                        <label for="#">Senha</label>
+                        <input type="password" class="senha" placeholder="Sua senha">
+                        <span id="eye-icon2" class="eye-icon" onclick="togglePasswordCreate()">
+                            <i class="fas fa-eye"></i> <!-- Ícone do olho -->
+                        </span>
+                    </div>
+                    <button>Criar Conta</button>
+                    <p>Já possui uma conta? <a href="#" class="link-login">Faça login agora!</a></p>
+                </form>
+            </div>
+        </div>
+
+        <div class="conteiner-modal-ass">
+            <div class="modal-ass">
+                <button class="sair"><i class="fa-solid fa-xmark"></i></button>
+                <div class="local-img">
+                    <img src="img/logo.webp" alt="logo">
+                </div>
+                <p>Selecione seu plano:</p>
+                <div class="content">
+
+                    <div class="valores">
+                        <div class="v-menores">
+                            <div class="planos escolhido">
+                                <h1><span>Mesal</span></h1>
+                                <h2><span>R$</span> <span>9,90</span></h2>
+                                <p><span>1 mês</span></p>
+                            </div>
+                            <div class="planos">
+                                <h1><span>Trimestral</span></h1>
+                                <h2><span>R$</span> <span>26,90</span></h2>
+                                <p><span>3 meses</span></p>
+                            </div>
+                        </div>
+                        <div class="v-maior planos">
+                            <h1><span>Anual</span></h1>
+                            <h2><span>R$</span> <span>96,90</span></h2>
+                            <p><span>1 ano</span></p>
+                        </div>
+                    </div>
+                    <div class="presente">
+                        <div class="icon">
+                            <i class="fa-solid fa-gift"></i>
+                        </div>
+                        <div class="text">
+                            <div class="red-bar">
+                                <span></span>
+                                <h1>Presentear inscrição</h1>
+                            </div>
+                            <p>Você receberá um link para presentear qualquer pessoa.</p>
+                        </div>
+                        <div>
+                            <i class="fa-solid fa-toggle-off btn-toggle"></i>
+                        </div>
+                    </div>
+                    <button class="continuar">Continuar</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <script src="javascript/script.js"></script>
+</body>
+
+</html>

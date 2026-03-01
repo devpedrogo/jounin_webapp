@@ -1,0 +1,99 @@
+@media screen and (max-width: 1200px) {
+    .nav-lateral{
+        display: none;
+        position: absolute;
+        width: 100%;
+        background-color: rgb(6, 6, 19);
+    }
+    nav .sair{
+        display: block;
+    }
+    .logo-nav img{
+        width: 55%;
+    }
+    .search{
+        display: none;
+    }
+    .buttons{
+        width: 100%;
+        justify-content: space-between;
+    }
+    .ass-text{
+        display: none;
+    }
+    .btns-laterais{
+        display: flex;
+        gap: 20px;
+    }
+    .btn-menu{
+        display: block;
+    }
+    .btn-ass{
+        padding: 0px 15px;
+        align-items: center;
+    }
+    .btn-ass i{
+        font-size: 18px;
+    }
+    main header{
+        padding: 0px 25px;
+    }
+    main section{
+        height: calc(100vh - 140px);
+    }
+    .nav-end{
+        display: block;
+        height: 65px;
+        width: 100%;
+        border-top: 1px solid gray;
+        padding: 0px;
+        margin: 0px;
+        overflow: hidden;
+        background-color: rgb(15, 15, 29)
+    }
+    .nav-end ul{
+        list-style-type: none;
+        display: flex;
+        height: 65px;
+        width: 100%;
+    }
+    .nav-end li{
+        display: flex;
+        width: 100%;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+    }
+    .nav-end li:hover{
+        background-color: rgba(250, 247, 247, 0.1);
+    }
+    .border-nav-end{
+        border-top: 4px solid gold;
+    }
+    .nav-end a{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        width: 50%;
+        padding: 10px 0px;
+        gap: 5px;
+        color: white;
+        font-size: 16px;
+        border-radius: 0px;
+    }
+    .nav-border{
+        border: 4px solid transparent;
+    }
+    .nav-end a:hover {
+        background-color: transparent;
+    }
+    .nav-end a i{
+        padding: 0px;
+        font-size: 18px;
+        color: gray;
+    }
+    .nav-end a:hover i{
+        color: gray;
+    }
+}
