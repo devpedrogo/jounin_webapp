@@ -51,5 +51,5 @@ O projeto foi construído pensando na fluidez. A Sidebar e o Modal de Login fora
 
 ## 👨‍💻 Autor
 
-Desenvolvido por **Pedro Gouveia**.
+Desenvolvido por **Pedro Gouveia (devpedrogo)**.
 Este projeto faz parte do meu aprendizado contínuo em desenvolvimento Web, unindo fundamentos de Front-end com práticas modernas de UI/UX.
